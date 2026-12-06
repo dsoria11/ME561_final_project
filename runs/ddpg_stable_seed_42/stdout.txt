@@ -1,0 +1,122 @@
+Starting ddpg_stable (seed 42) at 2026-12-01 17:56:05
+Ep: 403 | Step: 10000 | Avg Reward: 116.02
+Ep: 756 | Step: 20000 | Avg Reward: 134.06
+Ep: 1042 | Step: 30000 | Avg Reward: 168.48
+Ep: 1408 | Step: 40000 | Avg Reward: 128.42
+Ep: 1555 | Step: 50000 | Avg Reward: 326.74
+Saved ddpg_stable checkpoint at 50000 (Elapsed: 0:09:15)
+Ep: 1738 | Step: 60000 | Avg Reward: 262.6
+Ep: 1916 | Step: 70000 | Avg Reward: 271.62
+Ep: 2083 | Step: 80000 | Avg Reward: 274.24
+Ep: 2283 | Step: 90000 | Avg Reward: 238.82
+Ep: 2475 | Step: 100000 | Avg Reward: 248.59
+Saved ddpg_stable checkpoint at 100000 (Elapsed: 0:20:49)
+Ep: 2722 | Step: 110000 | Avg Reward: 194.26
+Ep: 2869 | Step: 120000 | Avg Reward: 320.71
+Ep: 3022 | Step: 130000 | Avg Reward: 290.14
+Ep: 3195 | Step: 140000 | Avg Reward: 279.66
+Ep: 3308 | Step: 150000 | Avg Reward: 410.5
+Saved ddpg_stable checkpoint at 150000 (Elapsed: 0:32:20)
+Ep: 3418 | Step: 160000 | Avg Reward: 424.84
+Ep: 3543 | Step: 170000 | Avg Reward: 382.77
+Ep: 3688 | Step: 180000 | Avg Reward: 331.76
+Ep: 3812 | Step: 190000 | Avg Reward: 375.09
+Ep: 3933 | Step: 200000 | Avg Reward: 403.02
+Saved ddpg_stable checkpoint at 200000 (Elapsed: 0:43:48)
+Ep: 4076 | Step: 210000 | Avg Reward: 335.62
+Ep: 4188 | Step: 220000 | Avg Reward: 422.82
+Ep: 4298 | Step: 230000 | Avg Reward: 421.93
+Ep: 4409 | Step: 240000 | Avg Reward: 402.68
+Ep: 4523 | Step: 250000 | Avg Reward: 402.74
+Saved ddpg_stable checkpoint at 250000 (Elapsed: 0:55:13)
+Ep: 4631 | Step: 260000 | Avg Reward: 429.95
+Ep: 4731 | Step: 270000 | Avg Reward: 475.28
+Ep: 4843 | Step: 280000 | Avg Reward: 413.66
+Ep: 4958 | Step: 290000 | Avg Reward: 405.19
+Ep: 5069 | Step: 300000 | Avg Reward: 418.57
+Saved ddpg_stable checkpoint at 300000 (Elapsed: 1:06:11)
+Ep: 5180 | Step: 310000 | Avg Reward: 415.28
+Ep: 5286 | Step: 320000 | Avg Reward: 449.77
+Ep: 5398 | Step: 330000 | Avg Reward: 419.76
+Ep: 5509 | Step: 340000 | Avg Reward: 419.3
+Ep: 5622 | Step: 350000 | Avg Reward: 410.86
+Saved ddpg_stable checkpoint at 350000 (Elapsed: 1:16:53)
+Ep: 5741 | Step: 360000 | Avg Reward: 405.5
+Ep: 5852 | Step: 370000 | Avg Reward: 421.79
+Ep: 5954 | Step: 380000 | Avg Reward: 449.17
+Ep: 6066 | Step: 390000 | Avg Reward: 405.82
+Ep: 6170 | Step: 400000 | Avg Reward: 434.24
+Saved ddpg_stable checkpoint at 400000 (Elapsed: 1:27:12)
+Ep: 6284 | Step: 410000 | Avg Reward: 397.42
+Ep: 6397 | Step: 420000 | Avg Reward: 406.64
+Ep: 6521 | Step: 430000 | Avg Reward: 363.63
+Ep: 6649 | Step: 440000 | Avg Reward: 362.31
+Ep: 6765 | Step: 450000 | Avg Reward: 393.71
+Saved ddpg_stable checkpoint at 450000 (Elapsed: 1:37:30)
+Ep: 6865 | Step: 460000 | Avg Reward: 465.38
+Ep: 6974 | Step: 470000 | Avg Reward: 423.5
+Ep: 7081 | Step: 480000 | Avg Reward: 421.21
+Ep: 7193 | Step: 490000 | Avg Reward: 394.05
+Ep: 7319 | Step: 500000 | Avg Reward: 344.92
+Saved ddpg_stable checkpoint at 500000 (Elapsed: 1:47:34)
+Ep: 7445 | Step: 510000 | Avg Reward: 345.05
+Ep: 7579 | Step: 520000 | Avg Reward: 323.6
+Ep: 7701 | Step: 530000 | Avg Reward: 360.68
+Ep: 7803 | Step: 540000 | Avg Reward: 446.05
+Ep: 7907 | Step: 550000 | Avg Reward: 443.92
+Saved ddpg_stable checkpoint at 550000 (Elapsed: 1:56:57)
+Ep: 8026 | Step: 560000 | Avg Reward: 377.01
+Ep: 8142 | Step: 570000 | Avg Reward: 392.27
+Ep: 8257 | Step: 580000 | Avg Reward: 403.46
+Ep: 8370 | Step: 590000 | Avg Reward: 399.55
+Ep: 8478 | Step: 600000 | Avg Reward: 426.44
+Saved ddpg_stable checkpoint at 600000 (Elapsed: 2:05:40)
+Ep: 8578 | Step: 610000 | Avg Reward: 448.3
+Ep: 8677 | Step: 620000 | Avg Reward: 459.52
+Ep: 8776 | Step: 630000 | Avg Reward: 451.09
+Ep: 8881 | Step: 640000 | Avg Reward: 425.94
+Ep: 8986 | Step: 650000 | Avg Reward: 422.23
+Saved ddpg_stable checkpoint at 650000 (Elapsed: 2:13:57)
+Ep: 9094 | Step: 660000 | Avg Reward: 413.67
+Ep: 9202 | Step: 670000 | Avg Reward: 415.0
+Ep: 9314 | Step: 680000 | Avg Reward: 401.49
+Ep: 9427 | Step: 690000 | Avg Reward: 396.13
+Ep: 9533 | Step: 700000 | Avg Reward: 421.58
+Saved ddpg_stable checkpoint at 700000 (Elapsed: 2:22:02)
+Ep: 9640 | Step: 710000 | Avg Reward: 421.08
+Ep: 9747 | Step: 720000 | Avg Reward: 419.45
+Ep: 9850 | Step: 730000 | Avg Reward: 435.9
+Ep: 9956 | Step: 740000 | Avg Reward: 430.96
+Ep: 10056 | Step: 750000 | Avg Reward: 453.78
+Saved ddpg_stable checkpoint at 750000 (Elapsed: 2:30:08)
+Ep: 10155 | Step: 760000 | Avg Reward: 462.69
+Ep: 10255 | Step: 770000 | Avg Reward: 456.11
+Ep: 10361 | Step: 780000 | Avg Reward: 424.81
+Ep: 10466 | Step: 790000 | Avg Reward: 430.83
+Ep: 10560 | Step: 800000 | Avg Reward: 483.89
+Saved ddpg_stable checkpoint at 800000 (Elapsed: 2:38:05)
+Ep: 10659 | Step: 810000 | Avg Reward: 462.83
+Ep: 10756 | Step: 820000 | Avg Reward: 464.01
+Ep: 10862 | Step: 830000 | Avg Reward: 423.44
+Ep: 10956 | Step: 840000 | Avg Reward: 481.8
+Ep: 11058 | Step: 850000 | Avg Reward: 448.19
+Saved ddpg_stable checkpoint at 850000 (Elapsed: 2:45:48)
+Ep: 11167 | Step: 860000 | Avg Reward: 423.1
+Ep: 11265 | Step: 870000 | Avg Reward: 464.55
+Ep: 11355 | Step: 880000 | Avg Reward: 513.17
+Ep: 11440 | Step: 890000 | Avg Reward: 534.15
+Ep: 11533 | Step: 900000 | Avg Reward: 486.34
+Saved ddpg_stable checkpoint at 900000 (Elapsed: 2:53:31)
+Ep: 11622 | Step: 910000 | Avg Reward: 510.59
+Ep: 11712 | Step: 920000 | Avg Reward: 505.62
+Ep: 11795 | Step: 930000 | Avg Reward: 547.26
+Ep: 11898 | Step: 940000 | Avg Reward: 438.43
+Ep: 11992 | Step: 950000 | Avg Reward: 478.09
+Saved ddpg_stable checkpoint at 950000 (Elapsed: 3:01:14)
+Ep: 12088 | Step: 960000 | Avg Reward: 474.83
+Ep: 12169 | Step: 970000 | Avg Reward: 566.46
+Ep: 12253 | Step: 980000 | Avg Reward: 540.68
+Ep: 12337 | Step: 990000 | Avg Reward: 550.11
+Ep: 12425 | Step: 1000000 | Avg Reward: 517.43
+Saved ddpg_stable checkpoint at 1000000 (Elapsed: 3:09:02)
+Finished ddpg_stable (seed 42) in 3:09:02

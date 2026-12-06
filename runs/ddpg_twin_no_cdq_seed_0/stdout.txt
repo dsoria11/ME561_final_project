@@ -1,0 +1,122 @@
+Starting ddpg_twin_no_cdq (seed 0) at 2026-12-01 14:37:20
+Ep: 417 | Step: 10000 | Avg Reward: 112.09
+Ep: 796 | Step: 20000 | Avg Reward: 117.61
+Ep: 993 | Step: 30000 | Avg Reward: 229.35
+Ep: 1170 | Step: 40000 | Avg Reward: 245.48
+Ep: 1375 | Step: 50000 | Avg Reward: 229.44
+Saved ddpg_twin_no_cdq checkpoint at 50000 (Elapsed: 0:08:41)
+Ep: 1554 | Step: 60000 | Avg Reward: 253.13
+Ep: 1716 | Step: 70000 | Avg Reward: 288.45
+Ep: 1898 | Step: 80000 | Avg Reward: 251.87
+Ep: 2042 | Step: 90000 | Avg Reward: 312.17
+Ep: 2184 | Step: 100000 | Avg Reward: 323.19
+Saved ddpg_twin_no_cdq checkpoint at 100000 (Elapsed: 0:19:01)
+Ep: 2314 | Step: 110000 | Avg Reward: 365.29
+Ep: 2482 | Step: 120000 | Avg Reward: 267.43
+Ep: 2639 | Step: 130000 | Avg Reward: 285.61
+Ep: 2772 | Step: 140000 | Avg Reward: 335.25
+Ep: 2944 | Step: 150000 | Avg Reward: 250.03
+Saved ddpg_twin_no_cdq checkpoint at 150000 (Elapsed: 0:29:06)
+Ep: 3086 | Step: 160000 | Avg Reward: 319.0
+Ep: 3208 | Step: 170000 | Avg Reward: 366.85
+Ep: 3341 | Step: 180000 | Avg Reward: 331.61
+Ep: 3480 | Step: 190000 | Avg Reward: 323.67
+Ep: 3604 | Step: 200000 | Avg Reward: 366.17
+Saved ddpg_twin_no_cdq checkpoint at 200000 (Elapsed: 0:39:54)
+Ep: 3733 | Step: 210000 | Avg Reward: 343.38
+Ep: 3962 | Step: 220000 | Avg Reward: 191.36
+Ep: 4103 | Step: 230000 | Avg Reward: 317.73
+Ep: 4247 | Step: 240000 | Avg Reward: 304.52
+Ep: 4393 | Step: 250000 | Avg Reward: 303.8
+Saved ddpg_twin_no_cdq checkpoint at 250000 (Elapsed: 0:50:16)
+Ep: 4535 | Step: 260000 | Avg Reward: 318.98
+Ep: 4672 | Step: 270000 | Avg Reward: 334.24
+Ep: 4798 | Step: 280000 | Avg Reward: 369.61
+Ep: 4926 | Step: 290000 | Avg Reward: 362.01
+Ep: 5064 | Step: 300000 | Avg Reward: 335.5
+Saved ddpg_twin_no_cdq checkpoint at 300000 (Elapsed: 1:00:45)
+Ep: 5202 | Step: 310000 | Avg Reward: 325.19
+Ep: 5350 | Step: 320000 | Avg Reward: 295.26
+Ep: 5471 | Step: 330000 | Avg Reward: 360.48
+Ep: 5607 | Step: 340000 | Avg Reward: 320.08
+Ep: 5748 | Step: 350000 | Avg Reward: 312.27
+Saved ddpg_twin_no_cdq checkpoint at 350000 (Elapsed: 1:11:11)
+Ep: 5888 | Step: 360000 | Avg Reward: 320.2
+Ep: 6024 | Step: 370000 | Avg Reward: 328.46
+Ep: 6157 | Step: 380000 | Avg Reward: 325.82
+Ep: 6306 | Step: 390000 | Avg Reward: 300.0
+Ep: 6458 | Step: 400000 | Avg Reward: 295.21
+Saved ddpg_twin_no_cdq checkpoint at 400000 (Elapsed: 1:21:38)
+Ep: 6609 | Step: 410000 | Avg Reward: 293.53
+Ep: 6769 | Step: 420000 | Avg Reward: 279.37
+Ep: 6910 | Step: 430000 | Avg Reward: 322.83
+Ep: 7048 | Step: 440000 | Avg Reward: 321.73
+Ep: 7183 | Step: 450000 | Avg Reward: 324.99
+Saved ddpg_twin_no_cdq checkpoint at 450000 (Elapsed: 1:32:06)
+Ep: 7328 | Step: 460000 | Avg Reward: 308.04
+Ep: 7495 | Step: 470000 | Avg Reward: 259.93
+Ep: 7651 | Step: 480000 | Avg Reward: 294.28
+Ep: 7796 | Step: 490000 | Avg Reward: 305.73
+Ep: 7931 | Step: 500000 | Avg Reward: 330.67
+Saved ddpg_twin_no_cdq checkpoint at 500000 (Elapsed: 1:42:33)
+Ep: 8069 | Step: 510000 | Avg Reward: 327.82
+Ep: 8219 | Step: 520000 | Avg Reward: 298.78
+Ep: 8374 | Step: 530000 | Avg Reward: 286.57
+Ep: 8520 | Step: 540000 | Avg Reward: 309.69
+Ep: 8668 | Step: 550000 | Avg Reward: 304.23
+Saved ddpg_twin_no_cdq checkpoint at 550000 (Elapsed: 1:53:06)
+Ep: 8821 | Step: 560000 | Avg Reward: 293.65
+Ep: 8964 | Step: 570000 | Avg Reward: 313.43
+Ep: 9106 | Step: 580000 | Avg Reward: 312.24
+Ep: 9268 | Step: 590000 | Avg Reward: 276.63
+Ep: 9434 | Step: 600000 | Avg Reward: 272.18
+Saved ddpg_twin_no_cdq checkpoint at 600000 (Elapsed: 2:03:37)
+Ep: 9590 | Step: 610000 | Avg Reward: 291.33
+Ep: 9749 | Step: 620000 | Avg Reward: 286.72
+Ep: 9908 | Step: 630000 | Avg Reward: 290.71
+Ep: 10052 | Step: 640000 | Avg Reward: 307.8
+Ep: 10190 | Step: 650000 | Avg Reward: 319.21
+Saved ddpg_twin_no_cdq checkpoint at 650000 (Elapsed: 2:14:06)
+Ep: 10338 | Step: 660000 | Avg Reward: 299.54
+Ep: 10481 | Step: 670000 | Avg Reward: 314.33
+Ep: 10613 | Step: 680000 | Avg Reward: 340.25
+Ep: 10762 | Step: 690000 | Avg Reward: 302.26
+Ep: 10902 | Step: 700000 | Avg Reward: 319.77
+Saved ddpg_twin_no_cdq checkpoint at 700000 (Elapsed: 2:24:36)
+Ep: 11036 | Step: 710000 | Avg Reward: 324.6
+Ep: 11191 | Step: 720000 | Avg Reward: 276.56
+Ep: 11335 | Step: 730000 | Avg Reward: 304.59
+Ep: 11480 | Step: 740000 | Avg Reward: 306.15
+Ep: 11629 | Step: 750000 | Avg Reward: 300.63
+Saved ddpg_twin_no_cdq checkpoint at 750000 (Elapsed: 2:34:09)
+Ep: 11767 | Step: 760000 | Avg Reward: 322.9
+Ep: 11900 | Step: 770000 | Avg Reward: 334.93
+Ep: 12034 | Step: 780000 | Avg Reward: 322.35
+Ep: 12174 | Step: 790000 | Avg Reward: 304.18
+Ep: 12314 | Step: 800000 | Avg Reward: 312.05
+Saved ddpg_twin_no_cdq checkpoint at 800000 (Elapsed: 2:43:03)
+Ep: 12460 | Step: 810000 | Avg Reward: 299.82
+Ep: 12609 | Step: 820000 | Avg Reward: 297.4
+Ep: 12759 | Step: 830000 | Avg Reward: 292.0
+Ep: 12919 | Step: 840000 | Avg Reward: 281.9
+Ep: 13081 | Step: 850000 | Avg Reward: 276.46
+Saved ddpg_twin_no_cdq checkpoint at 850000 (Elapsed: 2:51:55)
+Ep: 13239 | Step: 860000 | Avg Reward: 284.24
+Ep: 13398 | Step: 870000 | Avg Reward: 276.89
+Ep: 13542 | Step: 880000 | Avg Reward: 299.33
+Ep: 13687 | Step: 890000 | Avg Reward: 295.81
+Ep: 13826 | Step: 900000 | Avg Reward: 304.85
+Saved ddpg_twin_no_cdq checkpoint at 900000 (Elapsed: 3:00:49)
+Ep: 13959 | Step: 910000 | Avg Reward: 329.75
+Ep: 14097 | Step: 920000 | Avg Reward: 322.06
+Ep: 14238 | Step: 930000 | Avg Reward: 315.17
+Ep: 14383 | Step: 940000 | Avg Reward: 301.1
+Ep: 14524 | Step: 950000 | Avg Reward: 311.84
+Saved ddpg_twin_no_cdq checkpoint at 950000 (Elapsed: 3:09:42)
+Ep: 14672 | Step: 960000 | Avg Reward: 291.36
+Ep: 14816 | Step: 970000 | Avg Reward: 305.12
+Ep: 14964 | Step: 980000 | Avg Reward: 297.48
+Ep: 15107 | Step: 990000 | Avg Reward: 308.41
+Ep: 15247 | Step: 1000000 | Avg Reward: 313.25
+Saved ddpg_twin_no_cdq checkpoint at 1000000 (Elapsed: 3:18:37)
+Finished ddpg_twin_no_cdq (seed 0) in 3:18:37

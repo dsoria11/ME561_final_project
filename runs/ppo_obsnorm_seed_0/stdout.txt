@@ -1,0 +1,122 @@
+Starting ppo_obsnorm (seed 0) at 2026-12-01 18:50:37
+Ep: 300 | Step: 10000 | Avg Reward: 156.39
+Ep: 519 | Step: 20000 | Avg Reward: 214.65
+Ep: 697 | Step: 30000 | Avg Reward: 266.91
+Ep: 866 | Step: 40000 | Avg Reward: 286.97
+Ep: 1013 | Step: 50000 | Avg Reward: 324.44
+Saved ppo_obsnorm checkpoint at 50000 (Elapsed: 0:01:33)
+Ep: 1152 | Step: 60000 | Avg Reward: 343.6
+Ep: 1284 | Step: 70000 | Avg Reward: 361.59
+Ep: 1418 | Step: 80000 | Avg Reward: 356.67
+Ep: 1552 | Step: 90000 | Avg Reward: 361.16
+Ep: 1683 | Step: 100000 | Avg Reward: 363.51
+Saved ppo_obsnorm checkpoint at 100000 (Elapsed: 0:03:09)
+Ep: 1808 | Step: 110000 | Avg Reward: 382.93
+Ep: 1929 | Step: 120000 | Avg Reward: 402.96
+Ep: 2050 | Step: 130000 | Avg Reward: 397.82
+Ep: 2168 | Step: 140000 | Avg Reward: 406.6
+Ep: 2282 | Step: 150000 | Avg Reward: 425.7
+Saved ppo_obsnorm checkpoint at 150000 (Elapsed: 0:04:44)
+Ep: 2395 | Step: 160000 | Avg Reward: 423.21
+Ep: 2505 | Step: 170000 | Avg Reward: 437.13
+Ep: 2617 | Step: 180000 | Avg Reward: 432.81
+Ep: 2721 | Step: 190000 | Avg Reward: 460.24
+Ep: 2827 | Step: 200000 | Avg Reward: 451.9
+Saved ppo_obsnorm checkpoint at 200000 (Elapsed: 0:06:23)
+Ep: 2932 | Step: 210000 | Avg Reward: 451.43
+Ep: 3035 | Step: 220000 | Avg Reward: 462.89
+Ep: 3136 | Step: 230000 | Avg Reward: 471.28
+Ep: 3237 | Step: 240000 | Avg Reward: 478.6
+Ep: 3337 | Step: 250000 | Avg Reward: 486.01
+Saved ppo_obsnorm checkpoint at 250000 (Elapsed: 0:07:58)
+Ep: 3435 | Step: 260000 | Avg Reward: 489.63
+Ep: 3533 | Step: 270000 | Avg Reward: 489.62
+Ep: 3633 | Step: 280000 | Avg Reward: 487.03
+Ep: 3733 | Step: 290000 | Avg Reward: 489.48
+Ep: 3831 | Step: 300000 | Avg Reward: 498.23
+Saved ppo_obsnorm checkpoint at 300000 (Elapsed: 0:09:36)
+Ep: 3929 | Step: 310000 | Avg Reward: 504.12
+Ep: 4026 | Step: 320000 | Avg Reward: 509.44
+Ep: 4119 | Step: 330000 | Avg Reward: 527.29
+Ep: 4211 | Step: 340000 | Avg Reward: 543.14
+Ep: 4304 | Step: 350000 | Avg Reward: 531.11
+Saved ppo_obsnorm checkpoint at 350000 (Elapsed: 0:11:13)
+Ep: 4394 | Step: 360000 | Avg Reward: 546.87
+Ep: 4481 | Step: 370000 | Avg Reward: 559.4
+Ep: 4569 | Step: 380000 | Avg Reward: 557.32
+Ep: 4660 | Step: 390000 | Avg Reward: 536.65
+Ep: 4751 | Step: 400000 | Avg Reward: 533.94
+Saved ppo_obsnorm checkpoint at 400000 (Elapsed: 0:12:52)
+Ep: 4838 | Step: 410000 | Avg Reward: 562.56
+Ep: 4926 | Step: 420000 | Avg Reward: 554.92
+Ep: 5014 | Step: 430000 | Avg Reward: 557.96
+Ep: 5103 | Step: 440000 | Avg Reward: 540.71
+Ep: 5188 | Step: 450000 | Avg Reward: 579.44
+Saved ppo_obsnorm checkpoint at 450000 (Elapsed: 0:14:28)
+Ep: 5272 | Step: 460000 | Avg Reward: 565.76
+Ep: 5358 | Step: 470000 | Avg Reward: 553.58
+Ep: 5444 | Step: 480000 | Avg Reward: 565.29
+Ep: 5525 | Step: 490000 | Avg Reward: 597.66
+Ep: 5608 | Step: 500000 | Avg Reward: 583.71
+Saved ppo_obsnorm checkpoint at 500000 (Elapsed: 0:16:07)
+Ep: 5689 | Step: 510000 | Avg Reward: 600.09
+Ep: 5767 | Step: 520000 | Avg Reward: 616.92
+Ep: 5847 | Step: 530000 | Avg Reward: 617.47
+Ep: 5926 | Step: 540000 | Avg Reward: 623.65
+Ep: 6004 | Step: 550000 | Avg Reward: 640.04
+Saved ppo_obsnorm checkpoint at 550000 (Elapsed: 0:17:44)
+Ep: 6081 | Step: 560000 | Avg Reward: 633.81
+Ep: 6155 | Step: 570000 | Avg Reward: 669.55
+Ep: 6232 | Step: 580000 | Avg Reward: 633.45
+Ep: 6308 | Step: 590000 | Avg Reward: 643.39
+Ep: 6384 | Step: 600000 | Avg Reward: 650.2
+Saved ppo_obsnorm checkpoint at 600000 (Elapsed: 0:19:16)
+Ep: 6457 | Step: 610000 | Avg Reward: 661.28
+Ep: 6530 | Step: 620000 | Avg Reward: 668.96
+Ep: 6600 | Step: 630000 | Avg Reward: 722.19
+Ep: 6670 | Step: 640000 | Avg Reward: 712.1
+Ep: 6736 | Step: 650000 | Avg Reward: 741.74
+Saved ppo_obsnorm checkpoint at 650000 (Elapsed: 0:20:45)
+Ep: 6805 | Step: 660000 | Avg Reward: 723.41
+Ep: 6874 | Step: 670000 | Avg Reward: 720.7
+Ep: 6942 | Step: 680000 | Avg Reward: 726.46
+Ep: 7012 | Step: 690000 | Avg Reward: 715.98
+Ep: 7080 | Step: 700000 | Avg Reward: 724.29
+Saved ppo_obsnorm checkpoint at 700000 (Elapsed: 0:22:18)
+Ep: 7147 | Step: 710000 | Avg Reward: 731.17
+Ep: 7215 | Step: 720000 | Avg Reward: 735.68
+Ep: 7282 | Step: 730000 | Avg Reward: 742.62
+Ep: 7347 | Step: 740000 | Avg Reward: 760.53
+Ep: 7412 | Step: 750000 | Avg Reward: 768.7
+Saved ppo_obsnorm checkpoint at 750000 (Elapsed: 0:23:49)
+Ep: 7474 | Step: 760000 | Avg Reward: 796.38
+Ep: 7538 | Step: 770000 | Avg Reward: 780.57
+Ep: 7601 | Step: 780000 | Avg Reward: 794.09
+Ep: 7660 | Step: 790000 | Avg Reward: 852.12
+Ep: 7722 | Step: 800000 | Avg Reward: 801.43
+Saved ppo_obsnorm checkpoint at 800000 (Elapsed: 0:25:21)
+Ep: 7780 | Step: 810000 | Avg Reward: 850.46
+Ep: 7839 | Step: 820000 | Avg Reward: 854.1
+Ep: 7898 | Step: 830000 | Avg Reward: 833.18
+Ep: 7955 | Step: 840000 | Avg Reward: 881.74
+Ep: 8010 | Step: 850000 | Avg Reward: 894.11
+Saved ppo_obsnorm checkpoint at 850000 (Elapsed: 0:26:49)
+Ep: 8063 | Step: 860000 | Avg Reward: 936.67
+Ep: 8118 | Step: 870000 | Avg Reward: 920.28
+Ep: 8171 | Step: 880000 | Avg Reward: 951.32
+Ep: 8221 | Step: 890000 | Avg Reward: 1011.89
+Ep: 8274 | Step: 900000 | Avg Reward: 933.52
+Saved ppo_obsnorm checkpoint at 900000 (Elapsed: 0:28:23)
+Ep: 8325 | Step: 910000 | Avg Reward: 992.9
+Ep: 8376 | Step: 920000 | Avg Reward: 984.2
+Ep: 8427 | Step: 930000 | Avg Reward: 994.62
+Ep: 8474 | Step: 940000 | Avg Reward: 1071.86
+Ep: 8524 | Step: 950000 | Avg Reward: 999.22
+Saved ppo_obsnorm checkpoint at 950000 (Elapsed: 0:29:53)
+Ep: 8570 | Step: 960000 | Avg Reward: 1112.76
+Ep: 8620 | Step: 970000 | Avg Reward: 1015.3
+Ep: 8669 | Step: 980000 | Avg Reward: 1024.48
+Ep: 8715 | Step: 990000 | Avg Reward: 1100.5
+Ep: 8760 | Step: 1000000 | Avg Reward: 1089.6
+Saved ppo_obsnorm checkpoint at 1000000 (Elapsed: 0:31:26)
+Finished ppo_obsnorm (seed 0) in 0:31:26
