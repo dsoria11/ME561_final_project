@@ -1,6 +1,6 @@
 # Humanoid Walking with PPO, SAC and DDPG (from scratch)
 
-ME 461/561 Learning-Based Control for Robotics — Final Project (Project 1: Humanoid Walking)
+ME561 Learning-Based Control for Robotics: Final Project
 David Soria, University of New Mexico
 
 This repository benchmarks three model-free reinforcement learning algorithms on Gymnasium's
@@ -9,45 +9,11 @@ walk forward without falling. **PPO, SAC and DDPG (plus TD3-style variants) are 
 PyTorch**, with no RL libraries. All methods use the same 2 × 256 MLPs, a 1M-step budget and 3 random seeds.
 Seven ablations test which implementation choices close the gap between PPO/DDPG and SAC.
 
-- 📄 Report: [`report/ME561_Final_Report.pdf`](report/ME561_Final_Report.pdf)
-- 🖥️ Slides: [`report/ME561_Final_Presentation.pdf`](report/ME561_Final_Presentation.pdf)
-- 🏋️ Training: [`train.py`](train.py), run locally (see [Training](#training))
-- 📓 Plots and videos (Colab): [`notebooks/plots_and_videos.ipynb`](notebooks/plots_and_videos.ipynb)
+- Report: [`report/ME561_Final_Report.pdf`](report/ME561_Final_Report.pdf)
+- Training: [`train.py`](train.py), run locally (see [Training](#training))
+- Plots and videos (Colab): [`notebooks/plots_and_videos.ipynb`](notebooks/plots_and_videos.ipynb)
   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dsoria11/ME561_final_project/blob/main/notebooks/plots_and_videos.ipynb)
-- 🎥 Videos: [`videos/`](videos/)
-
-## Results
-
-Deterministic evaluation, 10 episodes per seed on held-out environment seeds, mean ± std over 3 seeds
-(`ppo_mb_3m`: 1 seed).
-
-| Configuration | Steps | Return | Episode length | Distance (m) | Speed (m/s) |
-|---|---|---|---|---|---|
-| **sac** (baseline) | 1M | **5358.31 ± 23.95** | **1000.00 ± 0.00** | **7.32 ± 0.39** | 0.49 ± 0.03 |
-| ppo_norm | 1M | 3700.17 ± 2108.52 | 689.47 ± 389.68 | 5.23 ± 3.65 | 0.47 ± 0.21 |
-| ppo_obsnorm | 1M | 2696.54 ± 2205.07 | 478.63 ± 355.72 | 5.54 ± 6.74 | 0.59 ± 0.41 |
-| ppo_mb | 1M | 828.56 ± 180.94 | 158.03 ± 34.98 | 1.20 ± 0.32 | 0.49 ± 0.11 |
-| ppo_mb_3m (n = 1) | 3M | 755.78 | 146.10 | 1.25 | 0.58 |
-| ddpg_stable | 1M | 624.27 ± 67.58 | 136.83 ± 14.20 | 0.06 ± 0.13 | 0.03 ± 0.06 |
-| ppo (baseline) | 1M | 559.54 ± 89.26 | 113.13 ± 17.73 | 0.27 ± 0.18 | 0.15 ± 0.12 |
-| ddpg_twin_no_cdq | 1M | 308.95 ± 6.78 | 70.40 ± 3.11 | 0.01 ± 0.25 | 0.04 ± 0.26 |
-| ddpg_twin (TD3) | 1M | 222.43 ± 71.14 | 47.53 ± 13.09 | 0.29 ± 0.19 | 0.36 ± 0.22 |
-| ddpg (baseline) | 1M | 67.01 ± 12.34 | 16.20 ± 2.84 | 0.06 ± 0.14 | 0.21 ± 0.48 |
-
-Key findings:
-- **SAC** survives the full 1000-step episode on every seed, with almost no spread across seeds.
-- **Normalization is what PPO needed.** Observation normalization, reward scaling and gradient clipping
-  (`ppo_norm`) raise PPO from 560 to 3700 (69% of SAC), but results vary widely across seeds.
-- **Adding minibatches, a learned σ and LR annealing hurt PPO** (`ppo_mb`), even with 3× the training steps.
-- **DDPG fails** without stabilization (falls in ~16 steps). Stabilizing it helps 9×; the TD3 changes did not help further in this setup.
-- About 93% of SAC's return is the +5/step alive bonus, so the learned gait is cautious (~0.5 m/s).
-
-| Baseline learning curves | Ablation results |
-|---|---|
-| ![](results/figures/baseline_learning_curves.png) | ![](results/figures/PPO_ablations.png) |
-
-Gait metrics (drift, torso wobble, action jerk, effort per meter, leg symmetry) are in
-[`results/gait_metrics_table.xlsx`](results/gait_metrics_table.xlsx) and Table 3 of the report.
+- Videos: [`videos/`](videos/)
 
 ## Repository layout
 
