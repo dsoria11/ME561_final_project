@@ -1,6 +1,6 @@
 # Humanoid Walking with PPO, SAC and DDPG (from scratch)
 
-ME 461/561 Learning-Based Control for Robotics — Final Project (Project 1: Humanoid Walking)
+ME561 Learning-Based Control for Robotics: Final Project (Project 1: Humanoid Walking)
 David Soria, University of New Mexico
 
 This repository benchmarks three model-free reinforcement learning algorithms on Gymnasium's
