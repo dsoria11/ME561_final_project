@@ -42,7 +42,7 @@ Key findings:
 
 | Baseline learning curves | Ablation results |
 |---|---|
-| ![](results/figures/baseline_learning_curves.png) | ![](results/figures/ppo_ablation_bar.png) |
+| ![](pictures/all_learning_curves.png) | ![](pictures/PPO_ablations.png) |
 
 Gait metrics (drift, torso wobble, action jerk, effort per meter, leg symmetry) are in
 [`results/gait_metrics.csv`](results/gait_metrics.csv) and Table 3 of the report.
