@@ -1,0 +1,21 @@
+{
+  "env_name": "Humanoid-v5",
+  "seed": 0,
+  "max_training_timesteps": 1000000,
+  "hidden_dim": 256,
+  "gamma": 0.99,
+  "print_freq": 10000,
+  "log_freq": 2000,
+  "save_model_freq": 50000,
+  "algo": "ddpg",
+  "start_steps": 10000,
+  "update_after": 1000,
+  "update_every": 50,
+  "batch_size": 256,
+  "buffer_size": 1000000,
+  "actor_lr": 0.001,
+  "critic_lr": 0.001,
+  "tau": 0.005,
+  "expl_noise": 0.1,
+  "noise_type": "gaussian"
+}
