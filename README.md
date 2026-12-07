@@ -1,6 +1,6 @@
 # Humanoid Walking with PPO, SAC and DDPG (from scratch)
 
-ME561 Learning-Based Control for Robotics: Final Project (Project 1: Humanoid Walking)
+ME 461/561 Learning-Based Control for Robotics — Final Project (Project 1: Humanoid Walking)
 David Soria, University of New Mexico
 
 This repository benchmarks three model-free reinforcement learning algorithms on Gymnasium's
@@ -9,10 +9,12 @@ walk forward without falling. **PPO, SAC and DDPG (plus TD3-style variants) are 
 PyTorch**, with no RL libraries. All methods use the same 2 × 256 MLPs, a 1M-step budget and 3 random seeds.
 Seven ablations test which implementation choices close the gap between PPO/DDPG and SAC.
 
-- Report: [`report/ME561_Final_Report.pdf`](report/ME561_Final_Report.pdf)
-- Google Colab Notebook (runs everything): [`notebooks/ME561_Final_Project.ipynb`](notebooks/ME561_Final_Project.ipynb)
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dsoria11/ME561_final_project/blob/main/notebooks/ME561_Final_Project.ipynb)
-- Videos: [`videos/`](videos/)
+- 📄 Report: [`report/ME561_Final_Report.pdf`](report/ME561_Final_Report.pdf)
+- 🖥️ Slides: [`report/ME561_Final_Presentation.pdf`](report/ME561_Final_Presentation.pdf)
+- 🏋️ Training: [`train.py`](train.py), run locally (see [Training](#training))
+- 📓 Plots and videos (Colab): [`notebooks/plots_and_videos.ipynb`](notebooks/plots_and_videos.ipynb)
+  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dsoria11/ME561_final_project/blob/main/notebooks/plots_and_videos.ipynb)
+- 🎥 Videos: [`videos/`](videos/)
 
 ## Results
 
@@ -42,7 +44,7 @@ Key findings:
 
 | Baseline learning curves | Ablation results |
 |---|---|
-| ![](pictures/all_learning_curves.png) | ![](pictures/PPO_ablations.png) |
+| ![](results/figures/baseline_learning_curves.png) | ![](results/figures/PPO_ablations.png) |
 
 Gait metrics (drift, torso wobble, action jerk, effort per meter, leg symmetry) are in
 [`results/gait_metrics_table.xlsx`](results/gait_metrics_table.xlsx) and Table 3 of the report.
@@ -50,6 +52,7 @@ Gait metrics (drift, torso wobble, action jerk, effort per meter, leg symmetry) 
 ## Repository layout
 
 ```
+train.py           # entry point: train any or all configurations locally
 humanoid_rl/
   config.py        # PPOConfig, SACConfig, DDPGConfig (hyperparameters)
   experiments.py   # the 10 configurations and seeds used in the report
@@ -61,7 +64,7 @@ humanoid_rl/
   evaluate.py      # CLI: deterministic evaluation + gait metrics -> results/*.csv
   plots.py         # CLI: learning curves and ablation bar charts -> results/figures/
   videos.py        # CLI: record MP4s of trained policies
-notebooks/         # Colab notebook that runs the whole pipeline
+notebooks/         # Colab notebook: evaluation, figures and videos from runs/
 runs/              # trained checkpoints, configs and training logs (one folder per variant/seed)
 results/           # evaluation tables and figures
 videos/            # recorded walking videos
@@ -87,26 +90,39 @@ python tests/smoke_test.py                          # ~3 min end-to-end check on
 
 On headless Linux or Colab, set `export MUJOCO_GL=egl` before recording videos.
 
-## Usage
+## Workflow
 
-**Evaluate the trained policies and regenerate the tables and figures** (no training needed):
+Training runs on your own machine; Colab is only used for the figures and videos.
+
+```
+python train.py ...  ->  runs/  ->  git push  ->  Colab notebook  ->  results/ + videos/
+```
+
+### Training
+
+```bash
+python train.py --all --workers 7                    # all 28 runs, 7 in parallel on CPU
+python train.py --variants sac --seeds 0             # one run (1M steps)
+python train.py --variants ppo ppo_norm              # all 3 seeds of two variants
+python train.py --variants sac --seeds 0 --steps 20000 --out runs_demo   # quick test
+```
+
+Each run is single-threaded on CPU when `--workers` > 1; with one worker it uses the GPU if there is one.
+Runs write to `runs/` and overwrite a folder with the same name; use `--out` to keep test runs separate.
+Commit `runs/` when training finishes so the notebook can use it.
+
+### Plots and videos (Colab)
+
+Open [`notebooks/plots_and_videos.ipynb`](notebooks/plots_and_videos.ipynb) in Colab (badge above) and run all
+cells. It clones this repository, evaluates every run in `runs/`, saves the tables to `results/`, the figures
+to `results/figures/` and the videos to `videos/`, then offers them as a zip download. A GPU runtime is not
+needed. The same steps also work locally:
 
 ```bash
 python -m humanoid_rl.evaluate        # -> results/eval_per_seed.csv, eval_summary.csv, gait_metrics.csv
 python -m humanoid_rl.plots           # -> results/figures/*.png, *.pdf
-python -m humanoid_rl.videos --variants sac ppo_norm ddpg_stable ddpg --seed 42
+python -m humanoid_rl.videos --variants sac ppo_norm ddpg_stable ddpg --seed 42   # needs MUJOCO_GL=egl on headless Linux
 ```
-
-**Train:**
-
-```bash
-python -m humanoid_rl.train --variants sac --seeds 0          # one run (1M steps)
-python -m humanoid_rl.train --variants ppo ppo_norm           # all 3 seeds of two variants
-python -m humanoid_rl.train --all --workers 7                 # all 28 runs, 7 in parallel on CPU
-python -m humanoid_rl.train --variants sac --seeds 0 --steps 20000 --out runs_demo   # quick test
-```
-
-New runs write to `runs/` by default and overwrite a run folder with the same name; use `--out` to keep them separate.
 
 ### Configurations
 
@@ -142,7 +158,8 @@ about as fast as a GPU per run and allows many runs in parallel.
 - **DDPG observation normalization** uses the running statistics at the time a transition is stored, so older
   buffer entries were normalized with older statistics.
 - **Reproducibility.** Seeds fix NumPy, PyTorch and the environment, but GPU kernels and CPU-vs-GPU differences
-  mean re-running will give close, not bit-identical, numbers.
+  mean re-running gives close, not bit-identical, numbers. Re-evaluating the committed checkpoints on CPU
+  reproduces the report's returns to within a few percent (e.g. `ppo_norm` 3673 vs 3700, `ddpg_twin` 219 vs 222).
 
 ## References
 
