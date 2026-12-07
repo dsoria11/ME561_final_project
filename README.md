@@ -32,7 +32,6 @@ humanoid_rl/
   videos.py        # CLI: record MP4s of trained policies
 notebooks/         # Colab notebook: evaluation, figures and videos from runs/
 runs/              # trained checkpoints, configs and training logs (one folder per variant/seed)
-results/           # evaluation tables and figures
 videos/            # recorded walking videos
 report/            # final report and slides
 tests/smoke_test.py
@@ -109,10 +108,7 @@ Full values are in `humanoid_rl/experiments.py` and each run's `config.json`.
 
 ### Compute
 
-Baselines ran on Google Colab with an NVIDIA L4 GPU (per seed: PPO ≈ 48 min, SAC ≈ 1 h 52 min,
-DDPG ≈ 1 h 52 min). Ablations ran on an 8-core AMD Ryzen 7 5700X, 7 runs in parallel on CPU
-(e.g. `ppo_norm` ≈ 29 min, `ddpg_stable` ≈ 4 h 13 min per seed). The networks are small, so a CPU is
-about as fast as a GPU per run and allows many runs in parallel.
+The networks are small, so a CPU is about as fast as a GPU per run and allows many runs in parallel.
 
 ## Implementation notes
 
