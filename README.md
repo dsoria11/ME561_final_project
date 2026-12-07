@@ -45,7 +45,7 @@ Key findings:
 | ![](pictures/all_learning_curves.png) | ![](pictures/PPO_ablations.png) |
 
 Gait metrics (drift, torso wobble, action jerk, effort per meter, leg symmetry) are in
-[`results/gait_metrics.csv`](results/gait_metrics.xlsx) and Table 3 of the report.
+[`results/gait_metrics_table.xlsx`](results/gait_metrics_table.xlsx) and Table 3 of the report.
 
 ## Repository layout
 
